@@ -1,0 +1,5 @@
+# Keep the personal walkthrough out of the assessment repository.
+SUBMISSION_BRIEF.md
+INTERVIEW_QA.md
+/preview/
+/node_modules/
